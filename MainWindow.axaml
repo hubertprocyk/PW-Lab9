@@ -1,0 +1,99 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        Width="800"
+        x:Class="Lab9.MainWindow"
+        Title="Lab9">
+  <StackPanel Margin="15" Spacing="10">
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Poznań, dnia:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field1TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Nr albumu:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field2TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Nazwisko i imię:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field3TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Semestr, rok:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field4TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Kierunek i stopień studiów:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field5TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Przedmiot:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field6TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Punkty:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field7TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Prowadzący:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field8TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Uzasadnienie:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field9TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Data i podpis studenta:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field10TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="1. Członek komisji:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field11TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="2. Członek komisji:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field12TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="3. Członek komisji:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field13TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Poznań, dnia" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field14TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Pieczątka i podpis:" Width="200" VerticalAlignment="Center" />
+      <TextBox Name="Field15TextBox" Width="300" VerticalAlignment="Center" />
+    </StackPanel>
+    
+    <Button Name="SaveButton" Content="Zapisz"
+            Margin="0,20,0,10" Padding="10,5" />
+    
+    <TextBlock Name="RecordCountText" 
+               FontSize="16" Margin="0,10" Text="Ilość wpisów w bazie: 0" />
+    
+    <StackPanel Orientation="Horizontal" Spacing="10" Margin="0,20">
+      <TextBlock Text="Załaduj wpis #:" VerticalAlignment="Center" />
+      <NumericUpDown Name="RecordNumberBox" Width="200" Minimum="1"
+                     VerticalAlignment="Center" />
+      <Button Name="LoadButton" Content="Załaduj" Padding="10,5"
+              VerticalAlignment="Center" />
+    </StackPanel>
+  </StackPanel>
+</Window>
